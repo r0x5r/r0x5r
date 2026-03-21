@@ -40,10 +40,10 @@ Delhi/NCR, India
 - Freelance/contract-based VAPT projects
 
 ## 🔗 Connect with Me
-- [Resume](https://r0x5r.github.io/Resume.pdf) *(Add your resume link)*
-- [Yogosha](https://yogosha.com/r/r0x5r) *(Update with your profile link if applicable)*
-- [Intigriti](https://app.intigriti.com/profile/rohit_badboi29) *(Update with your profile link if applicable)*
-- [LinkedIn](https://www.linkedin.com/in/r0x5r) *(Update with your LinkedIn URL)*
+- [Resume](https://r0x5r.github.io/Resume.pdf) 
+- [Yogosha](https://yogosha.com/r/r0x5r) 
+- [Intigriti](https://app.intigriti.com/profile/rohit_badboi29) 
+- [LinkedIn](https://www.linkedin.com/in/r0x5r) 
 
 ---
 
