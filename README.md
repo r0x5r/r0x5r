@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm [Rohit Sharma](https://github.com/r0x5r)
 
-**Security Analyst @ Netsentries** · **Independent Security Researcher** · **Bug Bounty Hunter**
+**Security Analyst ** · **Independent Security Researcher** · **Bug Bounty Hunter**
 
 📍 Delhi/NCR, India &nbsp;|&nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/r0x5r) [![Intigriti](https://img.shields.io/badge/Intigriti-FFFFFF?style=for-the-badge&logo=intigriti&logoColor=black)](https://app.intigriti.com/profile/rohit_badboi29) [![Yogosha](https://img.shields.io/badge/Yogosha-FF6B00?style=for-the-badge)](https://yogosha.com/r/r0x5r)
 
@@ -14,7 +14,7 @@
 
 ## 🛡️ What I Do
 
-I break things — **with permission** 😄. I'm a Security Analyst at **Netsentries**, diving deep into:
+I break things — **with permission** 😄. I'm a Security Analyst, diving deep into:
 
 - 🌐 **Web & API Penetration Testing** (Gray-box, OWASP Top 10, REST/SOAP)
 - 📱 **Mobile Security** — iOS & Android (OWASP MSTG/MASVS)
